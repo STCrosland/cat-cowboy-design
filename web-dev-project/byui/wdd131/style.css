@@ -1,3 +1,4 @@
+
 html, body {
     height: 100%;
 }
@@ -13,27 +14,46 @@ body {
 
 /*=== Fonts ===*/
 p {
-    color: #fff;
-    text-shadow: #670065;
+    color: #333;
+    text-shadow: none;
 }
 
 /* === Header === */
 header {
-    background: url("images/header-image.jpg") no-repeat center;
+    background: url("images/header-image.jpg") no-repeat center center;
     background-size: cover;
     height: 178px;
+    box-sizing: border-box;
     display: flex;
     align-items: center;
+    justify-content: center;
+    position: relative;
     margin: 0;
+    padding: 0 20px;
 }
 
 header img {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
     display: block;
     width: 90px;
     height: 100px;
+    box-sizing: border-box;
     border: 5px solid #ff0000;
     border-radius: 20px;
     box-shadow: 0 0 20px #fff;
+}
+
+header h1 {
+    color: #ffffff;
+    text-align: center;
+    margin: 0;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
 }
 
 /* === Navigation === */
@@ -51,16 +71,13 @@ nav {
     box-sizing: border-box;
 }
 
-/* CLEAN nav link styles (no duplicates) */
 nav a {
     color: #ffffff;
     text-decoration: none;
     font-size: 1.5em;
-
     display: block;
     padding: 20px;
     text-align: center;
-
     border-top: 1px solid grey;
     text-shadow: 0px 0px 3px #22a203;
     transition: background 0.3s ease, text-shadow 0.3s ease;
@@ -72,10 +89,10 @@ nav a:hover {
 }
 
 /* === Menu Button === */
-.menu-btn { 
-    cursor: pointer; 
-    border: none; 
-    background-color: transparent; 
+.menu-btn {
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
 }
 
 .bar1, .bar2, .bar3 {
@@ -86,205 +103,58 @@ nav a:hover {
 }
 
 .change .bar1 {
-  transform: translate(0, 11px) rotate(-45deg);
+    transform: translate(0, 11px) rotate(-45deg);
 }
-.change .bar2 { opacity: 0; }
+
+.change .bar2 {
+    opacity: 0;
+}
+
 .change .bar3 {
-  transform: translate(0, -11px) rotate(45deg);
+    transform: translate(0, -11px) rotate(45deg);
 }
 
-/* === MOBILE MENU RULES (UNDER 700px) ==== */
-@media screen and (max-width: 699px) {
+/* === SHARED TEXT WINDOWS === */
 
-    /* Show hamburger on mobile */
-    .menu-btn {
-        display: inline-block;
-    }
-
-    /* Make the nav a dropdown container on mobile */
-    nav {
-        flex-direction: column;
-        align-items: stretch;
-        height: auto;
-        gap: 0;
-        padding: 0;
-    }
-
-    /* Hide links by default on mobile */
-    nav a {
-        display: none;
-        width: 100%;
-        box-sizing: border-box;
-    }
-
-    /* Show links when JS toggles nav.open */
-    nav.open a {
-        display: block;
-    }
+/* Welcome windows */
+.welcome-message {
+    width: 92%;
+    max-width: 1200px;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.85);
+    border: 3px solid #f9cb00;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #ffffff;
+    padding: 15px;
+    box-sizing: border-box;
 }
 
-/* === Home Page === */
-.welcome-message > h1 {
-    color: #fff;
-    grid-column: 1 / -1;
-    justify-self: center;
-    text-align: center;
-}
-
-/* ===== FEATURED PROJECTS ===== */
-.featured-projects {
-    width: 90%;
-    max-width: 1400px;
-    margin: 40px auto;
-    display: grid;
-    grid-template-columns: 1fr;
-    justify-items: center;
-    gap: 40px;
-}
-
-.featured-projects > h2 {
-    color: #fff;
-    grid-column: 1 / -1;
-    text-align: center;
-}
-
-.featured-projects img {
-    height: 350px;
-    width: 350px;
-    border: 5px solid #f9cb00;
-    border-radius: 20px;
-    box-shadow: 0 0 20px #ffffff;
-}
-
-/* === Ponder Page === */
-.ponder-projects {
-    width: 90%;
-    max-width: 1400px;
-    margin: 40px auto;
-    display: grid;
-    grid-template-columns: 1fr;
-    justify-items: center;
-    gap: 40px;
-}
-
-.ponder-projects > * {
-    width: 100%;
-    max-width: 350px;
-    text-align: center;
-}
-
-.ponder-projects p {
-    color: #f9cb00;
-}
-
-.ponder-welcome > h1 {
-    grid-column: 1 / -1;
-    justify-self: center;
-    text-align: center;
-}
-
-.ponder-projects img {
-    height: 350px;
-    width: 350px;
-    border: 5px solid #f9cb00;
-    border-radius: 20px;
-    box-shadow: 0 0 20px #ffffff;
-}
-
-/* === Prove Page === */
-.prove-projects {
-    width: 90%;
-    max-width: 1400px;
-    margin: 40px auto;
-    display: grid;
-    grid-template-columns: 1fr;
-    justify-items: center;
-    gap: 40px;
-}
-
-.prove-projects > * {
-    width: 100%;
-    max-width: 350px;
-    text-align: center;
-}
-
-.prove-projects p {
-    color: #f9cb00;
-}
-
-.prove-welcome > h1 {
-    grid-column: 1 / -1;
-    justify-self: center;
-    text-align: center;
-}
-
-.prove-projects img {
-    height: 350px;
-    width: 350px;
-    border: 5px solid #f9cb00;
-    border-radius: 20px;
-    box-shadow: 0 0 20px #ffffff;
-}
-/*=== PREPARE ===*/
-.prepare-readings {
-    width: 90%;
-    max-width: 1400px;
-    margin: 40px auto;
-    display: grid;
-    grid-template-columns: 1fr;
-    justify-items: center;
-    gap: 40px;
-}
-
-.prepare-readings > * {
-    width: 100%;
-    max-width: 350px;
-    text-align: center;
-}
-
-.prepare-readings p {
-    color: #f9cb00;
-}
-
+/* Welcome window headings */
+.welcome-message > h1,
+.ponder-welcome > h1,
+.prove-welcome > h1,
 .prepare-welcome > h1 {
-    grid-column: 1 / -1;
-    justify-self: center;
+    color: #c800ff;
     text-align: center;
+    margin: 15px auto;
 }
 
-.prepare-readings img {
-    height: 350px;
-    width: 350px;
-    border: 5px solid #f9cb00;
-    border-radius: 20px;
-    box-shadow: 0 0 20px #ffffff;
+/* Welcome window paragraphs */
+.welcome-message p,
+.ponder-welcome p,
+.prove-welcome p,
+.prepare-welcome p {
+    color: #333;
+    padding: 10px;
+    margin: 10px;
 }
 
-/* === Final Project === */
-#final-project {
-    width: 90%;
-    max-width: 1400px;
-    margin: 40px auto;
-    display: grid;
-    grid-template-columns: 1fr;
-    justify-items: center;
-    gap: 40px;
-}
-
-#final-project > h2 {
-    color: #fff;
-    grid-column: 1 / -1;
-    text-align: center;
-}
-
-#final-project img {
-    height: 350px;
-    width: 350px;
-    border: 5px solid #f9cb00;
-    border-radius: 20px;
-    box-shadow: 0 0 20px #ffffff;
-}
-
+/* Project and reading containers */
+.featured-projects,
+.ponder-projects,
+.prove-projects,
+.prepare-readings,
+#final-project,
 #site-plan {
     width: 90%;
     max-width: 1400px;
@@ -295,12 +165,64 @@ nav a:hover {
     gap: 40px;
 }
 
-#site-plan > h2 {
-    color: #fff;
-    grid-column: 1 / -1;
+/* Project and reading paragraph windows */
+.featured-projects p,
+.ponder-projects p,
+.prove-projects p,
+.prepare-readings p,
+#final-project p,
+#site-plan p {
+    color: #333;
+    background: rgba(255, 255, 255, 0.85);
+    border: 3px solid #f9cb00;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #ffffff;
+    padding: 15px;
+    margin: 15px auto;
+}
+
+/* Project and reading heading windows */
+.featured-projects > h2,
+.ponder-projects h2,
+.ponder-projects h3,
+.prove-projects h2,
+.prove-projects h3,
+.prepare-readings h2,
+.prepare-readings h3,
+#final-project h2,
+#site-plan h2 {
+    color: #c800ff;
+    background: rgba(255, 255, 255, 0.85);
+    border: 3px solid #f9cb00;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #ffffff;
+    padding: 10px 20px;
+    margin: 15px auto;
     text-align: center;
 }
 
+/* Project heading positioning */
+.featured-projects > h2,
+#final-project > h2,
+#site-plan > h2 {
+    grid-column: 1 / -1;
+}
+
+/* Project and reading item sizing */
+.ponder-projects > *,
+.prove-projects > *,
+.prepare-readings > * {
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+}
+
+/* Project images */
+.featured-projects img,
+.ponder-projects img,
+.prove-projects img,
+.prepare-readings img,
+#final-project img,
 #site-plan img {
     height: 350px;
     width: 350px;
@@ -308,9 +230,22 @@ nav a:hover {
     border-radius: 20px;
     box-shadow: 0 0 20px #ffffff;
 }
+
+/* Featured project headings */
+.featured-projects h3 {
+    color: #c800ff;
+    background: rgba(255, 255, 255, 0.85);
+    border: 3px solid #f9cb00;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #ffffff;
+    padding: 10px;
+    margin: 15px auto;
+    text-align: center;
+}
+
 /* === FOOTER === */
 footer {
-    margin: 20px auto 0;
+    margin: 30px auto;
     width: 90%;
     max-width: 900px;
     text-align: center;
@@ -318,8 +253,10 @@ footer {
     border: 5px solid #f9cb00;
     border-radius: 20px;
     box-shadow: 0 0 20px #ffffff;
-    color: #f2c46e;
-    text-shadow: 1px 1px 3px #330033;
+    color: #333;
+    text-shadow: none;
+    background: rgba(255, 255, 255, 0.85);
+    box-sizing: border-box;
 }
 
 footer img {
@@ -330,22 +267,42 @@ footer img {
     box-shadow: 0 0 20px #ffffff;
 }
 
+/* === MOBILE MENU RULES (UNDER 700px) ==== */
+@media screen and (max-width: 699px) {
+
+    .menu-btn {
+        display: inline-block;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+        height: auto;
+        gap: 0;
+        padding: 0;
+    }
+
+    nav a {
+        display: none;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    nav.open a {
+        display: block;
+    }
+}
+
 /* ===== Tablet ===== */
 @media screen and (min-width: 700px) {
-    .featured-projects {
-        grid-template-columns: 1fr 1fr;
-    }
-    .ponder-projects {
-        grid-template-columns: 1fr 1fr;
-    }
-    .prove-projects {
+
+    .featured-projects,
+    .ponder-projects,
+    .prove-projects,
+    .prepare-readings {
         grid-template-columns: 1fr 1fr;
     }
 
-     .prepare-readings {
-        grid-template-columns: 1fr 1fr;
-    }
-    
     body {
         max-width: none;
     }
@@ -375,17 +332,11 @@ footer img {
 
 /* ===== Desktop ===== */
 @media screen and (min-width: 1000px) {
-    .featured-projects {
-        grid-template-columns: 1fr 1fr 1fr;
-    }
-    .ponder-projects {
-        grid-template-columns: 1fr 1fr 1fr;
-    }
-    .prove-projects {
-        grid-template-columns: 1fr 1fr 1fr;
-    }
 
-     .prepare-readings {
+    .featured-projects,
+    .ponder-projects,
+    .prove-projects,
+    .prepare-readings {
         grid-template-columns: 1fr 1fr 1fr;
     }
 
