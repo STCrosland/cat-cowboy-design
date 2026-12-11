@@ -48,7 +48,6 @@ const projectImages = [
         "images/week3/week3-5.jpg",
         "images/week3/week3-6.jpg",
         "images/week3/week3-7.jpg",
-        "images/week3/week3-8.jpg"
     ],
 
     // Week 4 Images
@@ -58,7 +57,19 @@ const projectImages = [
         "images/week4/week4-3.jpg",
         "images/week4/week4-4.jpg",
         "images/week4/week4-5.jpg",
-        "images/week4/week4-6.jpg"
+        "images/week4/week4-6.jpg",
+        "images/week4/week4-7.jpg"
+    ],
+
+    // Week 5 Images
+    [
+        "images/week5/week5-1.jpg",
+        "images/week5/week5-2.jpg",
+        "images/week5/week5-3.jpg",
+        "images/week5/week5-4.jpg",
+        "images/week5/week5-5.jpg",
+        "images/week5/week5-6.jpg",
+        "images/week5/week5-7.jpg"
     ]
 
 ];
