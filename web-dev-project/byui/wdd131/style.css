@@ -290,6 +290,16 @@ nav a:hover {
     text-align: left;
     margin: 15px auto;
 }
+
+/*About images*/
+#teacher img,
+#spencer-t-crosland img{
+    float: left;
+    display: block;
+    height: 400px;
+    max-width: 400px;
+    margin: 0 20px 20px 0;
+}
 /* === FOOTER === */
 footer {
     margin: 30px auto;
